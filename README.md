@@ -1,7 +1,7 @@
 
 # Boletín de Calificaciones
-Nombre: Kelvin Adames Mota 
-Matricula: 2026-0029
+#Nombre: Kelvin Adames Mota 
+#Matricula: 2026-0029
 
 Aplicación de escritorio en **Windows Forms (C#)** que permite registrar los datos de un estudiante, calcular el promedio de cuatro períodos por asignatura, evaluar la asistencia mínima (80 %) y mostrar el resumen general académico[cite: 1].
 
