@@ -16,13 +16,13 @@ Aplicación de escritorio en **Windows Forms (C#)** que permite registrar los da
 
 ### Formulario y registro de asignaturas
 
-> `<img width="541" height="349" alt="image" src="https://github.com/user-attachments/assets/b6fd2314-3daf-448a-ae90-ac4605bca366" />
-`
+> <img width="541" height="349" alt="image" src="https://github.com/user-attachments/assets/b6fd2314-3daf-448a-ae90-ac4605bca366" />
+
 
 ### Resumen del boletín
 
-> `<img width="538" height="346" alt="image" src="https://github.com/user-attachments/assets/6b6f8b1e-ae0d-4dad-86dd-72ff137b71e2" />
-`
+> <img width="538" height="346" alt="image" src="https://github.com/user-attachments/assets/6b6f8b1e-ae0d-4dad-86dd-72ff137b71e2" />
+
 
 ## Tecnologías utilizadas
 * C# y Windows Forms
